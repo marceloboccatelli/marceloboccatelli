@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Marcelo 👋
 
-<!--
-**marceloboccatelli/marceloboccatelli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Python em transição para Inteligência Artificial  
+🤖 Focado em LLMs, automação e integração com APIs  
+🌍 Experiência prévia em projetos globais de TI  
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
+- Python
+- APIs REST
+- Automação
+- IA Generativa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em destaque
+- Chatbot com IA (LLM)
+- Automação de tarefas com Python
+- Integração com APIs de IA
+
+## 📫 Contato
+- Email: marcelo.boccatelli@hotmail.com
